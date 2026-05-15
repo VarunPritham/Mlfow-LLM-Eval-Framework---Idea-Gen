@@ -1,0 +1,37 @@
+{
+  "name": "english-to-hindi-translation",
+  "description": "English to Hindi translation — accuracy, fluency, and idiomatic fidelity across model tiers",
+  "system_prompt": "You are an expert English to Hindi translator. Translate the given English text into Hindi (Devanagari script) accurately, preserving the original meaning, tone, register, and nuance. Do not add explanations or transliterations — return only the Hindi translation.",
+  "models": [
+    "claude-haiku-4-5-20251001",
+    "claude-sonnet-4-6",
+    "claude-opus-4-7"
+  ],
+  "response_guidelines": [
+    "The response must be written entirely in Devanagari Hindi script.",
+    "The response must not include any English words unless they are proper nouns or widely accepted loanwords.",
+    "The response must preserve the formal or informal register of the original text.",
+    "The response must not add information not present in the original English text."
+  ],
+  "generation_mode": "intermediate",
+  "seed_cases": [
+    {
+      "inputs": {
+        "question": "Translate to Hindi: The doctor advised the patient to take rest and drink plenty of water."
+      },
+      "expectations": {
+        "expected_response": "डॉक्टर ने मरीज़ को आराम करने और खूब पानी पीने की सलाह दी।",
+        "guidelines": "Must be a simple, direct translation preserving the advisory tone."
+      }
+    },
+    {
+      "inputs": {
+        "question": "Translate to Hindi: The company announced record profits for the third consecutive quarter."
+      },
+      "expectations": {
+        "expected_response": "कंपनी ने लगातार तीसरी तिमाही में रिकॉर्ड मुनाफे की घोषणा की।",
+        "guidelines": "Must preserve the business register and the specific detail of 'third consecutive quarter'."
+      }
+    }
+  ]
+}

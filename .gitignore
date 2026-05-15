@@ -1,0 +1,28 @@
+# Secrets — NEVER commit
+.env
+
+# MLflow runtime artifacts (large binaries, local DB)
+mlflow.db
+mlartifacts/
+mlruns/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# Virtual envs
+.venv/
+venv/
+env/
+
+# macOS
+.DS_Store
+
+# Generated datasets (local copies — server-side is source of truth)
+datasets/generated/
+
+# IDE
+.idea/
+.vscode/

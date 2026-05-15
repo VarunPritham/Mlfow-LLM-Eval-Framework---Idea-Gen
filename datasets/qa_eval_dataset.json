@@ -1,0 +1,47 @@
+[
+  {
+    "inputs": {
+      "question": "What is MLflow and what problem does it solve?"
+    },
+    "expectations": {
+      "expected_response": "MLflow is an open-source MLOps platform that solves the problem of tracking, managing, and deploying machine learning models. It provides experiment tracking, model registry, and deployment tools.",
+      "guidelines": "The response must mention experiment tracking and model registry as key features."
+    }
+  },
+  {
+    "inputs": {
+      "question": "What is the capital of France?"
+    },
+    "expectations": {
+      "expected_response": "Paris is the capital of France.",
+      "guidelines": "The response must be a single sentence and name Paris directly."
+    }
+  },
+  {
+    "inputs": {
+      "question": "Explain the difference between supervised and unsupervised learning."
+    },
+    "expectations": {
+      "expected_response": "Supervised learning uses labeled training data with known outputs to train a model. Unsupervised learning finds patterns in data without predefined labels or target outputs.",
+      "guidelines": "The response must contrast both learning types and mention labeled data for supervised learning."
+    }
+  },
+  {
+    "inputs": {
+      "question": "What is a transformer model in machine learning?"
+    },
+    "expectations": {
+      "expected_response": "A transformer is a deep learning architecture that uses self-attention mechanisms to process sequences in parallel. It is the foundation of modern LLMs like GPT and Claude.",
+      "guidelines": "The response must mention self-attention as the core mechanism."
+    }
+  },
+  {
+    "inputs": {
+      "question": "How do you prevent overfitting in a neural network?"
+    },
+    "expectations": {
+      "expected_response": "Common techniques include dropout, L1/L2 regularization, early stopping, data augmentation, and reducing model complexity.",
+      "guidelines": "The response must name at least three distinct regularization or prevention techniques."
+    }
+  }
+]

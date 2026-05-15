@@ -1,0 +1,45 @@
+{
+  "name": "ml-qa",
+  "description": "Machine learning Q&A — factual accuracy and conciseness",
+  "system_prompt": "You are a concise ML expert. Answer clearly and factually in under 150 words.",
+  "models": [
+    "claude-haiku-4-5-20251001",
+    "claude-sonnet-4-6",
+    "claude-opus-4-7"
+  ],
+  "response_guidelines": [
+    "The response must be in English.",
+    "The response must not contain speculation or unverified claims.",
+    "The response must be concise and avoid unnecessary filler phrases."
+  ],
+  "test_cases": [
+    {
+      "inputs": { "question": "What is MLflow and what problem does it solve?" },
+      "expectations": {
+        "expected_response": "MLflow is an open-source MLOps platform for tracking, managing, and deploying ML models. It provides experiment tracking, a model registry, and deployment tools.",
+        "guidelines": "Must mention experiment tracking and model registry."
+      }
+    },
+    {
+      "inputs": { "question": "Explain the difference between supervised and unsupervised learning." },
+      "expectations": {
+        "expected_response": "Supervised learning trains on labeled data with known outputs. Unsupervised learning finds patterns in unlabeled data without predefined targets.",
+        "guidelines": "Must contrast both types and mention labeled vs unlabeled data."
+      }
+    },
+    {
+      "inputs": { "question": "What is a transformer model in machine learning?" },
+      "expectations": {
+        "expected_response": "A transformer is a deep learning architecture using self-attention to process sequences in parallel. It underpins modern LLMs like GPT and Claude.",
+        "guidelines": "Must mention self-attention as the core mechanism."
+      }
+    },
+    {
+      "inputs": { "question": "How do you prevent overfitting in a neural network?" },
+      "expectations": {
+        "expected_response": "Common techniques: dropout, L1/L2 regularization, early stopping, data augmentation, and reducing model complexity.",
+        "guidelines": "Must name at least three distinct techniques."
+      }
+    }
+  ]
+}
